@@ -1,6 +1,17 @@
-# Awesome-Incremental-Cloud-Data-Ingestion
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Incremental Cloud Data Ingestion Banner" />
+</p>
 
-## Top Incremental Cloud Data Ingestion Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Incremental-Cloud-Data-Ingestion/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Incremental-Cloud-Data-Ingestion?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🚀 Awesome-Incremental-Cloud-Data-Ingestion
+
+## 🌐 Top Incremental Cloud Data Ingestion Ecosystem
 
 
 
@@ -40,67 +51,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global data integration and cloud ETL/CDC market is estimated at **$15B–$20B+ annually** (growing ~12%–15% CAGR) as enterprises shift toward real-time lakehouse architectures and AI-ready pipelines. The sector is **moderately fragmented**: hyperscalers and lakehouse giants (AWS, Databricks, Snowflake) anchor native ingestion, while specialized SaaS leaders (Fivetran, Confluent, Airbyte) and a vibrant open-source ecosystem compete across connectors, CDC latency, and pricing models.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Databricks Auto Loader](https://databricks.com)**  
-
-  Incremental cloud-storage ingestion engine using Structured Streaming, directory listing, and S3/GCS/Azure file-notification queues to process millions of new JSON, CSV, Parquet, Avro, and binary files with automatic schema evolution.
-
-
-
-- **[Fivetran](https://fivetran.com)**  
-
-  Fully managed automated ELT platform delivering incremental database replication, high-volume log-based CDC, SaaS API connectors, and automatic schema drift handling into warehouses and Iceberg/Delta lakes.
-
-
-
-- **[Airbyte Cloud](https://airbyte.com)**  
-
-  Managed cloud edition of the open-source Airbyte ELT platform offering 550+ incremental connectors, Change Data Capture (CDC), and managed cloud infrastructure.
-
-
-
-- **[Confluent Cloud](https://confluent.io)**  
-
-  Cloud-native Apache Kafka and Apache Flink streaming platform with 120+ fully managed source/sink connectors, Schema Registry, and Tableflow for real-time Iceberg/Delta ingestion.
-
-
-
-- **[Estuary Flow](https://estuary.dev)**  
-
-  Real-time DataOps and incremental CDC/ELT platform unifying sub-second streaming replication and batch backfills into cloud warehouses, lakes, and operational databases.
-
-
-
-- **[Stitch (Qlik)](https://stitchdata.com)**  
-
-  Cloud-first, developer-friendly ETL service built on the Singer specification for scheduled incremental replication from SaaS apps and databases into data warehouses.
-
-
-
-- **[Rivery (Boomi Data Integration)](https://rivery.io)**  
-
-  Cloud ELT and data pipeline orchestration platform featuring incremental CDC ingestion, API-to-warehouse connectors, and automated schema mapping.
-
-
-
-- **[AWS Glue (Glue Streaming & Bookmarks)](https://amazon.com)**  
-
-  Serverless data integration service using Job Bookmarks and Spark Structured Streaming to incrementally track and ingest newly added S3 partitions and JDBC tables.
-
-
-
-- **[Matillion Data Productivity Cloud](https://matillion.com)**  
-
-  Cloud-native data integration and transformation platform supporting incremental CDC pipelines, low-code connectors, and pushdown warehouse ELT.
-
-
-
-- **[Snowflake Snowpipe & Snowpipe Streaming](https://snowflake.com)**  
-
-  Serverless continuous data ingestion service automatically loading micro-batches from cloud storage event notifications and low-latency streaming rows directly into Snowflake tables.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Valuation / Revenue |
+| --- | --- | --- | --- | --- |
+| **[AWS Glue (Glue Streaming & Bookmarks)](https://amazon.com)** | Serverless data integration service using Job Bookmarks and Spark Structured Streaming to incrementally track and ingest newly added S3 partitions and JDBC tables. | **$0.44 per DPU-hour** (ETL jobs, min 2 DPUs, billed per second; ~$0.29/DPU-hour for Flex) | **Free forever (Catalog only):** First 1M objects stored & 1M requests/month free; no free tier for ETL compute | **~$184B+ annualized AWS revenue** (trillions standalone valuation) |
+| **[Databricks Auto Loader](https://databricks.com)** | Incremental cloud-storage ingestion engine using Structured Streaming, directory listing, and S3/GCS/Azure file-notification queues to process millions of new JSON, CSV, Parquet, Avro, and binary files with automatic schema evolution. | **$0.15 per DBU** (Jobs Compute baseline) + cloud VM/storage costs | **14-day free trial:** Up to $400 in free credits (no card required); **Free Edition:** Forever free for learning with daily quota limits | **$236B valuation** ($8B+ revenue run-rate) |
+| **[Snowflake Snowpipe & Snowpipe Streaming](https://snowflake.com)** | Serverless continuous data ingestion service automatically loading micro-batches from cloud storage event notifications and low-latency streaming rows directly into Snowflake tables. | **$2.00 per credit** (Standard Edition; Snowpipe billed at a fixed credit-per-GB rate) | **30-day free trial:** $400 in free usage credits (whichever comes first, no credit card required) | **~$100B–$106B market cap** (~$6B TTM product revenue) |
+| **[Confluent Cloud](https://confluent.io)** | Cloud-native Apache Kafka and Apache Flink streaming platform with 120+ fully managed source/sink connectors, Schema Registry, and Tableflow for real-time Iceberg/Delta ingestion. | **$0/mo** pay-as-you-go Basic tier; Standard starts at **$0.75 per eCKU-hour** (~$385+/mo baseline) | **Free Basic tier** (single-broker, strict throughput/partition caps) + **$400 signup credits** valid for 30 days | **~$11B enterprise value** (IBM acquisition; $1.17B annual revenue) |
+| **[Stitch (Qlik)](https://stitchdata.com)** | Cloud-first, developer-friendly ETL service built on the Singer specification for scheduled incremental replication from SaaS apps and databases into data warehouses. | **$100/month** (Standard plan for up to 5M rows/month, 1 destination, 10 sources) | **14-day free trial:** Unlimited row syncing & all integrations (no permanent free tier) | **~$10B estimated valuation** (Qlik; $300M–$665M+ revenue) |
+| **[Fivetran](https://fivetran.com)** | Fully managed automated ELT platform delivering incremental database replication, high-volume log-based CDC, SaaS API connectors, and automatic schema drift handling into warehouses and Iceberg/Delta lakes. | **$5 base/month** per active connection + usage (~$495 per 1M MAR on Standard tier) | **Free forever plan:** Up to 500,000 MAR/month (ingestion), 3,500 MAR (reverse ETL), & 5,000 dbt model runs | **$5.6B–$8.4B valuation** ($500M–$600M ARR) |
+| **[Rivery (Boomi Data Integration)](https://rivery.io)** | Cloud ELT and data pipeline orchestration platform featuring incremental CDC ingestion, API-to-warehouse connectors, and automated schema mapping. | **$0.90 per RPU/BDU credit** (pay-as-you-go Base tier) | **14-day free trial:** Up to 1,000 free credits (whichever comes first; no permanent free tier) | **$3B–$4B valuation** (Boomi; $500M+ ARR) |
+| **[Airbyte Cloud](https://airbyte.com)** | Managed cloud edition of the open-source Airbyte ELT platform offering 550+ incremental connectors, Change Data Capture (CDC), and managed cloud infrastructure. | **$20/month** (Standard plan; $5/extra credit, 4 credits/GB for DBs/files, 6 credits/1M rows for APIs) | **14-day free trial:** 400 trial credits (~100 GB of syncs, whichever comes first) | **$1.5B valuation** ($10M–$20M est. revenue) |
+| **[Matillion Data Productivity Cloud](https://matillion.com)** | Cloud-native data integration and transformation platform supporting incremental CDC pipelines, low-code connectors, and pushdown warehouse ELT. | **~$20,000–$35,000/year** est. entry tier (credit-based: 1–3 credits/task hour) | **14-day free trial:** 500 free credits to test connectors & pipelines | **$1.5B valuation** (~$90.1M annual revenue) |
+| **[Estuary Flow](https://estuary.dev)** | Real-time DataOps and incremental CDC/ELT platform unifying sub-second streaming replication and batch backfills into cloud warehouses, lakes, and operational databases. | **$0.50 per GB** + **$100/month** per connector instance (first 6; $50/mo each after) | **Free forever (Developer plan):** Up to 10 GB/month data movement & 2 concurrent connector instances | **~$24M total funding** (~$2M–$5M est. ARR) |
 
 
 
